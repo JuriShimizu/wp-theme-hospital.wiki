@@ -1,6 +1,6 @@
 # 本番で実施する手順
 
-## Posts
+## Postsを作る
 * Index Page 
   * トップページに記載する内容を書く。
   * テンプレートをFront Pageに設定。
@@ -16,3 +16,6 @@
 ## Customize
 * Static Front Page  
   * Front page -> Index Pageに変更
+
+* Side Bar
+  * 左に設定
