@@ -2,9 +2,9 @@
 
 ## Posts
 * Index Page  
-** トップページに記載する内容を書く。
-** テンプレートをFront Pageに設定。
+  * トップページに記載する内容を書く。
+  * テンプレートをFront Pageに設定。
 
 ## Customize
 * Static Front Page  
-** Front page -> Index Pageに変更
+  * Front page -> Index Pageに変更
