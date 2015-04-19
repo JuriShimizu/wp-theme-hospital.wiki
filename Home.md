@@ -1,4 +1,5 @@
 # 本番で実施する手順
 
-* a
-* b
+## Customize
+* Static Front Page
+** Front page -> Index Pageに変更
