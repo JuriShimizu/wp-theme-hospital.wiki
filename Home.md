@@ -24,4 +24,4 @@
 >Advanced Custom Fields  
 >Version: 4.4.1  
 >Author: Elliot Condon  
-![](https://files.slack.com/files-pri/T03776QE1-F04PNA0M2/screen_shot_2015-05-09_at_6.43.55_pm.png)
+[設定内容](https://files.slack.com/files-pri/T03776QE1-F04PNA0M2/screen_shot_2015-05-09_at_6.43.55_pm.png)
