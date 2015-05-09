@@ -21,6 +21,6 @@
   * 左に設定
 
 ## 必要なプラグイン
->Advanced Custom Fields
->Version: 4.4.1
->Author: Elliot Condon
+>Advanced Custom Fields  
+>Version: 4.4.1  
+>Author: Elliot Condon  
