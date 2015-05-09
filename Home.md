@@ -1,17 +1,22 @@
 # 本番で実施する手順
 
 ## Pagesを作る
-* Index Page 
+* Index 
   * トップページに記載する内容を書く。
   * テンプレートをFront Pageに設定。
 
-* About Page
+* About 
+  * 親PageをIndex Pageに設定
 
-* Staff Page
+* Staff 
+  * 親PageをIndex Pageに設定
 
-* Access Page
+* Examination
+  * 親PageをIndex Pageに設定
 
-* Recruit Page
+* Access 
+
+* Recruit 
 
 ## Customize
 * Static Front Page  
