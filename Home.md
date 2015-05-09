@@ -24,7 +24,7 @@
 * Recruit 
 
 ## Advanced Custom Fieldの設定
-* TopGridを作成する([TopGrid設定内容](https://files.slack.com/files-pri/T03776QE1-F04PNAB88/screen_shot_2015-05-09_at_6.46.23_pm.png))
+* TopGridを作成する（[TopGrid設定内容](https://files.slack.com/files-pri/T03776QE1-F04PNAB88/screen_shot_2015-05-09_at_6.46.23_pm.png)）
 * About, Staff, ExaminationのPageにTitleJaの入力欄が出来てるので、設定する
   * About : 病院紹介
   * Staff : スタッフ
