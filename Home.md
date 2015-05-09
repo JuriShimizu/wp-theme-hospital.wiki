@@ -2,8 +2,8 @@
 
 ## Pagesを作る
 * Index 
-  * トップページに記載する内容を書く。
-  * テンプレートをFront Pageに設定。
+  * トップページに記載する内容を書く
+  * テンプレートをFront Pageに設定
 
 * About 
   * 親PageをIndex Pageに設定
