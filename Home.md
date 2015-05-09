@@ -1,6 +1,6 @@
 # 本番で実施する手順
 
-## Postsを作る
+## Pagesを作る
 * Index Page 
   * トップページに記載する内容を書く。
   * テンプレートをFront Pageに設定。
@@ -19,3 +19,8 @@
 
 * Side Bar
   * 左に設定
+
+## 必要なプラグイン
+>Advanced Custom Fields
+>Version: 4.4.1
+>Author: Elliot Condon
