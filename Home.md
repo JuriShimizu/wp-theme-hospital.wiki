@@ -12,12 +12,15 @@
 
 * About 
   * 親PageをIndex Pageに設定
+  * Slugをaboutに設定
 
 * Staff 
   * 親PageをIndex Pageに設定
+  * Slugをstaffに設定
 
 * Examination
   * 親PageをIndex Pageに設定
+  * Slugをexaminationに設定
 
 * Access 
 
