@@ -6,19 +6,19 @@
 >Author: Elliot Condon  
 
 ## Pagesを作る
-* Index 
+* ホーム : HOME 
   * トップページに記載する内容を書く
   * テンプレートをFront Pageに設定
 
-* About 
+* 病院紹介 : ABOUT
   * 親PageをIndex Pageに設定
   * Slugをaboutに設定
 
-* Staff 
+* スタッフ : STAFF 
   * 親PageをIndex Pageに設定
   * Slugをstaffに設定
 
-* Examination
+* 診療案内 : EXAMINATION
   * 親PageをIndex Pageに設定
   * Slugをexaminationに設定
 
