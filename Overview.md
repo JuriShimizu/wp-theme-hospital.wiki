@@ -11,15 +11,12 @@
   * テンプレートをFront Pageに設定
 
 * 病院紹介 : ABOUT
-  * 親PageをIndex Pageに設定
   * Slugをaboutに設定
 
 * スタッフ : STAFF 
-  * 親PageをIndex Pageに設定
   * Slugをstaffに設定
 
 * 診療案内 : EXAMINATION
-  * 親PageをIndex Pageに設定
   * Slugをexaminationに設定
 
 * Access 
