@@ -5,6 +5,10 @@
 >Version: 4.4.1  
 >Author: Elliot Condon  
 
+## コメント欄を廃止
+Settings -> Discussion 
+Allow people to post comments on new articles のチェックを外す
+
 ## Pagesを作る
 * ホーム : HOME 
   * トップページに記載する内容を書く
@@ -36,4 +40,3 @@
 
 * Side Bar
   * 左に設定
-
