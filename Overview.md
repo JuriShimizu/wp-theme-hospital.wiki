@@ -6,7 +6,7 @@
 >Author: Elliot Condon  
 
 ## コメント欄を廃止
-* Settings -> Discussion 
+Settings -> Discussion  
 Allow people to post comments on new articles のチェックを外す
 
 ## Pagesを作る
